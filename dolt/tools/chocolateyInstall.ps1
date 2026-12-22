@@ -5,9 +5,9 @@ $packageArgs = @{
   fileType       = 'MSI'
   softwareName   = 'dolt'
 
-  checksum       = '480224faa5875655fc02d864e7f05859009d3222e8784de2e09f53a7af3ac095'
+  checksum       = '01c1cefb49aa0b9545c5e6701d1f2ef82d67c62e874ac98bd471caf44007e58b'
   checksumType   = 'sha256'
-  url            = 'https://github.com/dolthub/dolt/releases/download/v2.8.6/dolt-windows-amd64.msi'
+  url            = 'https://github.com/dolthub/dolt/releases/download/v2.9.0/dolt-windows-amd64.msi'
 
   silentArgs     = '/quiet'
   validExitCodes = @(0)
